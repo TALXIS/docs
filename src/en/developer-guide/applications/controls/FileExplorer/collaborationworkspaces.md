@@ -78,7 +78,7 @@ The following settings individually control whether each action is available to 
 | **Details Pane Enabled** | Info panel (file metadata) |
 | **New Document Enabled** | New folder, new document, from template |
 
-If you need help, [open an issue](https://github.com/TALXIS/client-controls/issues/new/choose).
+If you need help, [ask in the community discussions](https://github.com/TALXIS/community/discussions).
 
 
 
